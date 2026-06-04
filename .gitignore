@@ -1,0 +1,31 @@
+# Dataset and footage — MUST NOT be committed per challenge rules
+dataset/
+events_output/
+*.mp4
+*.avi
+*.mov
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker volumes
+pgdata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
